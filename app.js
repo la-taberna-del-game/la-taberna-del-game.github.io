@@ -1,7 +1,7 @@
 // La Taberna del Game: invitación, contador en vivo y hora del cine.
 
 // ⚠️ Pon aquí el código de una invitación que NO caduque (lo que va después de discord.gg/).
-const INVITACION = "";
+const INVITACION = "DX5tpgdW4j";
 
 const CINE = { dia: 6 /* sábado (0 = domingo) */, hora: 21, minuto: 0, zona: "Europe/Madrid" };
 
